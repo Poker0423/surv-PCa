@@ -1,0 +1,42 @@
+{
+  "Concatenation": {
+    "cindex": 0.5650531135531135,
+    "cindex_std": 0.29656493342009566,
+    "ibs": NaN,
+    "ibs_std": NaN,
+    "auc_3yr": 0.5592795701243056,
+    "auc_3yr_std": 0.31895846550736245,
+    "cindex_ci_lo": 0.4815923992673993,
+    "cindex_ci_hi": 0.6441557234432234
+  },
+  "SimpleAttention": {
+    "cindex": 0.4923241758241758,
+    "cindex_std": 0.31389746488399556,
+    "ibs": NaN,
+    "ibs_std": NaN,
+    "auc_3yr": 0.4883098605674973,
+    "auc_3yr_std": 0.3638466084720351,
+    "cindex_ci_lo": 0.40408008241758236,
+    "cindex_ci_hi": 0.5743219322344321
+  },
+  "TFN_rank32": {
+    "cindex": 0.5663443223443224,
+    "cindex_std": 0.29080127523264254,
+    "ibs": NaN,
+    "ibs_std": NaN,
+    "auc_3yr": 0.5408831763288755,
+    "auc_3yr_std": 0.3144245898293356,
+    "cindex_ci_lo": 0.4842588827838828,
+    "cindex_ci_hi": 0.6463368589743589
+  },
+  "Transformer_CLS": {
+    "cindex": 0.5481117216117216,
+    "cindex_std": 0.3200588736625262,
+    "ibs": NaN,
+    "ibs_std": NaN,
+    "auc_3yr": 0.5283925401323615,
+    "auc_3yr_std": 0.3603835135312307,
+    "cindex_ci_lo": 0.45904922161172157,
+    "cindex_ci_hi": 0.6337298076923077
+  }
+}

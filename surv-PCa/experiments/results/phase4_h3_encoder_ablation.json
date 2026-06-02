@@ -1,0 +1,43 @@
+{
+  "ResNet50_ImageNet": {
+    "cindex": 0.5181818181818182,
+    "cindex_std": 0.35719034185181026,
+    "ibs": NaN,
+    "ibs_std": NaN,
+    "auc_3yr": 0.45,
+    "auc_3yr_std": 0.45825756949558405,
+    "cindex_ci_lo": 0.2178030303030303,
+    "cindex_ci_hi": 0.8333333333333334
+  },
+  "ResNet50_RandomInit": {
+    "cindex": 0.5290909090909091,
+    "cindex_std": 0.28168194817300257,
+    "ibs": NaN,
+    "ibs_std": NaN,
+    "auc_3yr": 0.5264507422402159,
+    "auc_3yr_std": 0.3241801414202796,
+    "cindex_ci_lo": 0.24242424242424238,
+    "cindex_ci_hi": 0.7333333333333333
+  },
+  "MUSK_ms_aug": {
+    "cindex": 0.5187878787878788,
+    "cindex_std": 0.31654354573308063,
+    "ibs": NaN,
+    "ibs_std": NaN,
+    "auc_3yr": 0.5833333333333334,
+    "auc_3yr_std": 0.4013864859597432,
+    "cindex_ci_lo": 0.24666666666666667,
+    "cindex_ci_hi": 0.7911363636363625,
+    "note": "MUSK trained on TCGA-PRAD slides \u2014 performance may be inflated due to data leakage. Compare vs RandomInit to assess magnitude."
+  },
+  "TITAN": {
+    "cindex": 0.4624242424242424,
+    "cindex_std": 0.23781682265697546,
+    "ibs": NaN,
+    "ibs_std": NaN,
+    "auc_3yr": 0.3931174089068826,
+    "auc_3yr_std": 0.2234369556118859,
+    "cindex_ci_lo": 0.21995454545454549,
+    "cindex_ci_hi": 0.6158181818181815
+  }
+}

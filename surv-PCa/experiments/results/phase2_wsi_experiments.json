@@ -1,0 +1,32 @@
+{
+  "WSI_only": {
+    "cindex": 0.5052527472527472,
+    "cindex_std": 0.34613207858375755,
+    "ibs": NaN,
+    "ibs_std": NaN,
+    "auc_3yr": 0.49315022389942437,
+    "auc_3yr_std": 0.35143497475758834,
+    "cindex_ci_lo": 0.41293891941391936,
+    "cindex_ci_hi": 0.5993000915750916
+  },
+  "Clinical_WSI_fusion": {
+    "cindex": 0.556602564102564,
+    "cindex_std": 0.33328989082628985,
+    "ibs": NaN,
+    "ibs_std": NaN,
+    "auc_3yr": 0.5531592667489644,
+    "auc_3yr_std": 0.3609361616270639,
+    "cindex_ci_lo": 0.46005082417582416,
+    "cindex_ci_hi": 0.6495509615384615
+  },
+  "Clinical_only_subset": {
+    "cindex": 0.48016666666666663,
+    "cindex_std": 0.35753752969163943,
+    "ibs": NaN,
+    "ibs_std": NaN,
+    "auc_3yr": 0.47146453393599097,
+    "auc_3yr_std": 0.3882484939949262,
+    "cindex_ci_lo": 0.38616579670329676,
+    "cindex_ci_hi": 0.5770809523809524
+  }
+}
